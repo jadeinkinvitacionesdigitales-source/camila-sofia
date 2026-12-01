@@ -15,12 +15,17 @@
   /* ---------- datos ---------- */
   if (C.edad) document.querySelectorAll('[data-edad]').forEach(function (el) { el.textContent = C.edad; });
 
-  /* ---------- nombre letra por letra ---------- */
+  /* ---------- nombre ---------- */
   var nom = q('#nombre');
-  nom.innerHTML = Array.from(C.nombre || nom.textContent).map(function (ch, i) {
-    if (ch === ' ') return ' ';
-    return '<span class="letra" style="animation-delay:' + (1.1 + i * 0.07).toFixed(2) + 's">' + ch + '</span>';
-  }).join('');
+  var palabras = (C.nombre || nom.textContent).trim().split(/\s+/);
+  nom.replaceChildren();
+  palabras.forEach(function (palabra, indice) {
+    var nombre = document.createElement('span');
+    nombre.className = 'letra';
+    nombre.style.animationDelay = (1.1 + indice * 0.18).toFixed(2) + 's';
+    nombre.textContent = palabra;
+    nom.appendChild(nombre);
+  });
 
   /* ---------- flores en los laterales, una debajo de otra ---------- */
   (function () {
@@ -34,7 +39,7 @@
       if (Math.abs(H - alto) < 40) return; alto = H;
       var semilla = 7, azar = function () { semilla = (semilla * 9301 + 49297) % 233280; return semilla / 233280; };
       var W = main.clientWidth, paso = W < 420 ? 118 : 135, html = '', n = 0;
-      for (var y = q('.portada').offsetHeight; y < H - 60; y += paso) {
+      for (var y = 10; y < H - 60; y += paso) {
         ['izq', 'der'].forEach(function (lado, k) {
           var t = Math.round((W < 420 ? 92 : 112) + azar() * 42);
           var top = Math.round(y + k * paso / 2 + (azar() - .5) * 26);
