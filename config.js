@@ -19,7 +19,7 @@ window.CUMPLE = {
 
   // Carpeta de Google Drive para que los invitados suban sus fotos
   // (compartida como "Cualquier persona con el enlace — Editor"). Vacío = el botón usa el WhatsApp del evento.
-  drive: '',
+  drive: 'https://drive.google.com/drive/folders/1NtVcHEi3ZAVucBCtpeoZylcIMOtmC37Y?usp=sharing',
 
   // Canción de fondo (biblioteca MUS-033)
   cancion: 'media-cancion.mp3',
