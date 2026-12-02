@@ -22,7 +22,7 @@ window.CUMPLE = {
   drive: 'https://drive.google.com/drive/folders/1NtVcHEi3ZAVucBCtpeoZylcIMOtmC37Y?usp=sharing',
 
   // Canción de fondo (biblioteca MUS-033)
-  cancion: 'media-cancion.mp3',
-  cancionTitulo: 'Tropicoqueta',
+  cancion: 'media-tropicoqueta-instrumental.mp3',
+  cancionTitulo: 'Tropicoqueta (Instrumental)',
   cancionInicio: 0, // segundos
 };
