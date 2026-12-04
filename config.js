@@ -5,7 +5,7 @@
 window.CUMPLE = {
   nombre: 'Camila Sofía',
   nombreCompleto: 'Camila Sofía De los Ríos Ruiz',
-  edad: 'XI', // como lo escribió el cliente en el formulario ("cumpleaños no. XI")
+  edad: 'XV',
 
   // Fecha y hora (hora de Panamá, -05:00)
   fecha: '2026-12-27T13:00:00-05:00',
