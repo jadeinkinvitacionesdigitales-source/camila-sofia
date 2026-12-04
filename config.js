@@ -5,7 +5,7 @@
 window.CUMPLE = {
   nombre: 'Camila Sofía',
   nombreCompleto: 'Camila Sofía De los Ríos Ruiz',
-  edad: 'XV',
+  edad: '15',
 
   // Fecha y hora (hora de Panamá, -05:00)
   fecha: '2026-12-27T13:00:00-05:00',
